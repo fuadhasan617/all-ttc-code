@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.form{
+    width: 440px;
+    height: 460px;
+    padding: 25px 20px;
+    border: 2px solid;
+    margin: auto;
+    margin-top: 60PX;
+}
+.form h1{
+    /* margin: auto; */
+    text-align: center;
+    margin: 20px;
+}
+.form form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.form form label{
+    padding: 10px 0px;
+}
+.form form input{
+    width: 100%;
+    border: none;
+    border-bottom: 2PX solid;
+    outline: none;
+}
